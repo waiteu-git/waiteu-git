@@ -32,4 +32,5 @@
 
 ### Activities
 
-Exhibitor at OSC2026 Tokyo/Fall
+- Exhibitor and student lightning talk at OSC2026 Tokyo/Fall
+- Security Camp 2026 Online, intermediate course
