@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="56" viewBox="0 0 420 56" role="img" aria-label="Hi, I'm waiteu">
+<style>
+text{font:600 28px -apple-system,"Segoe UI",sans-serif;fill:#1f2328}
+.cursor{fill:#1f2328;animation:blink 1s steps(1) infinite}
+.hand{transform-origin:348px 38px;animation:wave 2.4s ease-in-out infinite}
+.cover{animation:type 1.6s steps(16) both}
+.cursor-move{animation:move 1.6s steps(16) both}
+@keyframes type{from{width:0}to{width:250px}}
+@keyframes move{from{transform:translateX(-250px)}to{transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes wave{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+@media (prefers-color-scheme:dark){text,.cursor{fill:#f0f6fc}}
+@media (prefers-reduced-motion:reduce){.cover,.cursor-move,.hand,.cursor{animation:none}}
+</style>
+<clipPath id="c"><rect class="cover" x="70" y="0" width="250" height="56"/></clipPath>
+<text x="74" y="38" textLength="232" clip-path="url(#c)">Hi, I'm waiteu</text>
+<g class="cursor-move"><rect class="cursor" x="314" y="14" width="2" height="30"/></g>
+<text class="hand" x="332" y="38">👋</text>
+</svg>
