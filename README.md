@@ -22,7 +22,7 @@
 </tr>
 </table>
 
-<p align="center"><sub>I also use <img src="https://img.shields.io/badge/Gemini-30363d?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" align="center"> to review my writing.</sub></p>
+<p align="center">I also use <img src="https://img.shields.io/badge/Gemini-30363d?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" align="absmiddle"> to review my writing.</p>
 
 <p align="center"><img src="https://usage.waiteu.dev/usage.svg" alt="AI usage meter"></p>
 
