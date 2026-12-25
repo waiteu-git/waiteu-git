@@ -1,14 +1,10 @@
-<p align="center"><img src="assets/hello.svg" width="420" height="56" alt="Hi, I'm waiteu"></p>
+<p align="center"><a href="https://waiteu.dev"><img src="assets/waiteu-dev.png" width="100%" alt="waiteu.dev (Positioning, Sensing, AI, Electronics)"></a></p>
+
+<h3 align="center"><a href="https://waiteu.dev">Find me at waiteu.dev →</a></h3>
 
 <p align="center">Student, Tokyo University of Science.<br>Building apps and websites on my own with AI-driven development.</p>
 
-<p align="center">Positioning ・ Sensing ・ AI ・ Electronics</p>
-
-<p align="center"><a href="https://waiteu.dev"><img src="https://img.shields.io/badge/waiteu.dev-30363d?style=flat-square" alt="waiteu.dev"></a> <a href="https://x.com/waiteu_dev"><img src="https://img.shields.io/badge/@waiteu__dev-30363d?style=flat-square&logo=x&logoColor=white" alt="@waiteu_dev"></a> <a href="https://zenn.dev/waiteu"><img src="https://img.shields.io/badge/Zenn-30363d?style=flat-square&logo=zenn&logoColor=white" alt="Zenn"></a> <a href="mailto:contact@waiteu.dev"><img src="https://img.shields.io/badge/Mail-30363d?style=flat-square" alt="Mail"></a></p>
-
-<br>
-
-<p align="center">My apps and websites are on <a href="https://waiteu.dev">waiteu.dev</a>.</p>
+<p align="center"><a href="https://x.com/waiteu_dev"><img src="https://img.shields.io/badge/@waiteu__dev-30363d?style=flat-square&logo=x&logoColor=white" alt="@waiteu_dev"></a> <a href="https://zenn.dev/waiteu"><img src="https://img.shields.io/badge/Zenn-30363d?style=flat-square&logo=zenn&logoColor=white" alt="Zenn"></a> <a href="mailto:contact@waiteu.dev"><img src="https://img.shields.io/badge/Mail-30363d?style=flat-square" alt="Mail"></a></p>
 
 <br>
 
