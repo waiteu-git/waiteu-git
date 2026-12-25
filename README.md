@@ -12,9 +12,9 @@
 
 <br>
 
-### Development with AI
+### What I build
 
-<p align="center"><sub>Direction and requirements: me → Most of the development: Claude Code → Checking the results: me<br>I also use Gemini to review my writing.</sub></p>
+<p align="center">Mobile apps / Web apps / Browser extensions / In-car navigation / Indoor AR<br><sub>Built with Claude Code and reviewed with Gemini.</sub></p>
 
 <p align="center"><img src="https://usage.waiteu.dev/usage.svg" alt="AI usage meter"></p>
 
